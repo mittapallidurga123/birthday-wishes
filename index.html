@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Happy Birthday Tejashwini</title>
+
+<style>
+
+body{
+margin:0;
+padding:0;
+background-image:url("https://images.unsplash.com/photo-1530103862676-de8c9debad1d");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+background-attachment:fixed;
+min-height:100vh;
+font-family:Arial;
+color:white;
+text-align:center;
+overflow:hidden;
+}
+
+.overlay{
+background:rgba(0,0,0,0.6);
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+h1{
+font-size:65px;
+color:gold;
+margin-bottom:10px;
+}
+
+.name{
+font-size:55px;
+color:pink;
+font-weight:bold;
+margin-bottom:20px;
+}
+
+p{
+font-size:30px;
+margin:6px;
+}
+
+.footer{
+margin-top:30px;
+font-size:24px;
+color:lightyellow;
+}
+
+/* Balloons animation */
+
+.balloon{
+position:absolute;
+bottom:-150px;
+width:80px;
+animation:float 8s linear infinite;
+}
+
+.balloon:nth-child(1){left:10%; animation-delay:0s;}
+.balloon:nth-child(2){left:30%; animation-delay:2s;}
+.balloon:nth-child(3){left:50%; animation-delay:4s;}
+.balloon:nth-child(4){left:70%; animation-delay:1s;}
+.balloon:nth-child(5){left:90%; animation-delay:3s;}
+
+@keyframes float{
+0%{transform:translateY(0);}
+100%{transform:translateY(-110vh);}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<h1>🎉 Happy Birthday 🎂</h1>
+
+<div class="name">Tejashwini</div>
+
+<p>May your life be filled with happiness ✨</p>
+<p>May all your dreams come true 💖</p>
+<p>Stay blessed and keep smiling always 😊</p>
+
+<div class="footer">
+From your friend 😊 <br>
+– Durga
+</div>
+
+</div>
+
+<img src="https://cdn-icons-png.flaticon.com/512/3468/3468379.png" class="balloon">
+<img src="https://cdn-icons-png.flaticon.com/512/3468/3468379.png" class="balloon">
+<img src="https://cdn-icons-png.flaticon.com/512/3468/3468379.png" class="balloon">
+<img src="https://cdn-icons-png.flaticon.com/512/3468/3468379.png" class="balloon">
+<img src="https://cdn-icons-png.flaticon.com/512/3468/3468379.png" class="balloon">
+
+</body>
+</html>
